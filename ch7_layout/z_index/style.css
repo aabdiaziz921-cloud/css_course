@@ -1,0 +1,34 @@
+ .red_div{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 200px;
+    border: solid 10px purple;
+    border-radius: 50%;
+    background-color: red;
+    z-index: 40px;
+}
+
+ .green_div{
+    position: absolute;
+    left: 0;
+    top: 50px;
+    width: 200px;
+    height: 200px;
+    border: solid 10px darkgoldenrod;
+    border-radius: 50%;
+    background-color: green;
+        z-index:20 ;
+}
+ .blue_div{
+    position: absolute;
+    left: 0;
+    top: 100px;
+    width: 200px;
+    height: 200px;
+    border: solid 10px black;
+    border-radius: 50%;
+    background-color: blue;
+        z-index: 30px;
+}

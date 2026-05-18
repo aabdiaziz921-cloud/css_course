@@ -1,0 +1,23 @@
+div{
+    position: static;
+    border-style: solid;
+    border-width: 10px;
+   border-color: blue;
+   border-radius: 10px;
+   height: 200px;
+   width: 200px;
+   margin-bottom: 5px;
+   
+
+
+}
+.the_relative{
+    position: relative;
+    left: 100px;
+    
+}
+.the_absolute{
+    position: sticky;
+    top: 0;
+    left: 0;
+}
